@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JKSSB Online Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <span class="logo">J</span>
+        <div>
+            <h2>JKSSB Online Test</h2>
+            <small>Practice • Prepare • Succeed</small>
+        </div>
+    </div>
+    <span class="exam-label">EXAM PORTAL</span>
+</header>
+
+<main class="container">
+
+    <section id="homeScreen" class="panel home-screen">
+        <div class="hero-icon">📝</div>
+        <p class="eyebrow">YOUR EXAM PREPARATION PARTNER</p>
+        <h1>Welcome to JKSSB Mock Test</h1>
+        <p class="subtitle">
+            Practice your knowledge and improve your exam performance.
+        </p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <span>📚</span>
+                <strong>10</strong>
+                <small>Questions</small>
+            </div>
+            <div class="info-card">
+                <span>⏱️</span>
+                <strong>10 Min</strong>
+                <small>Duration</small>
+            </div>
+            <div class="info-card">
+                <span>🎯</span>
+                <strong>20</strong>
+                <small>Total Marks</small>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <h3>Test Instructions</h3>
+            <ul>
+                <li>Each correct answer carries 2 marks.</li>
+                <li>Each incorrect answer deducts 0.5 marks.</li>
+                <li>Unattempted questions carry zero marks.</li>
+                <li>You can navigate between questions.</li>
+                <li>Test submits automatically when time ends.</li>
+            </ul>
+        </div>
+
+        <button id="startBtn" class="primary-btn">
+            Start Test →
+        </button>
+    </section>
+
+    <section id="quizScreen" class="panel quiz-screen hidden">
+
+        <div class="quiz-header">
+            <div>
+                <p class="eyebrow">JKSSB MOCK EXAM</p>
+                <h2>General Knowledge</h2>
+            </div>
+            <div class="timer-box">
+                <small>TIME LEFT</small>
+                <strong id="timer">10:00</strong>
+            </div>
+        </div>
+
+        <div class="progress-info">
+            <span id="questionCount">Question 1 of 10</span>
+            <span id="progressPercent">10%</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="progressBar"></div>
+        </div>
+
+        <div class="question-area">
+            <span class="question-tag">QUESTION</span>
+            <h3 id="questionText"></h3>
+            <div id="optionsContainer" class="options-list"></div>
+        </div>
+
+        <div class="navigation">
+            <button id="prevBtn" class="secondary-btn">← Previous</button>
+            <button id="nextBtn" class="primary-btn">Next →</button>
+        </div>
+
+        <div class="question-palette">
+            <h4>Question Navigation</h4>
+            <div id="palette"></div>
+            <div class="legend">
+                <span>🟢 Answered</span>
+                <span>⚪ Not answered</span>
+                <span>🔵 Current</span>
+            </div>
+        </div>
+
+        <button id="submitBtn" class="submit-btn">
+            Submit Test
+        </button>
+    </section>
+
+    <section id="resultScreen" class="panel result-screen hidden">
+        <div class="result-icon">🏆</div>
+        <p class="eyebrow">TEST COMPLETED</p>
+        <h1>Your Result</h1>
+
+        <div class="score-circle">
+            <strong id="score">0</strong>
+            <span>Out of 20</span>
+        </div>
+
+        <h2 id="resultMessage">Good effort!</h2>
+        <p id="percentage">0% Score</p>
+
+        <div class="result-grid">
+            <div class="result-card correct">
+                <strong id="correctCount">0</strong>
+                <small>Correct</small>
+            </div>
+            <div class="result-card wrong">
+                <strong id="wrongCount">0</strong>
+                <small>Wrong</small>
+            </div>
+            <div class="result-card skipped">
+                <strong id="skippedCount">0</strong>
+                <small>Skipped</small>
+            </div>
+        </div>
+
+        <button id="reviewBtn" class="primary-btn">
+            Review Answers
+        </button>
+
+        <button id="restartBtn" class="secondary-btn">
+            Restart Test
+        </button>
+
+        <div id="reviewContainer" class="review-container hidden">
+            <h2>Answer Explanations</h2>
+            <div id="reviewList"></div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 JKSSB Online Test | Practice Makes Progress</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
